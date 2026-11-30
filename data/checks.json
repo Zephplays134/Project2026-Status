@@ -1,18 +1,18 @@
 {
   "schema": 1,
   "about": "Written by scripts/check.mjs (GitHub Actions, every 6 hours). Watched values, what changed, attention flags. The three headline answers are never changed automatically.",
-  "lastRun": "2026-11-29T07:23:46.045Z",
+  "lastRun": "2026-11-30T08:16:53.957Z",
   "lastRunOk": true,
-  "lastCommittedRun": "2026-11-29T07:23:46.045Z",
+  "lastCommittedRun": "2026-11-30T08:16:53.957Z",
   "schedule": "every 6 hours (cron 17 */6 * * *, UTC) + manual runs",
   "watched": {
     "testUpdated": "2026-11-27T17:11:18.02Z",
     "buildUpdated": "2026-11-05T00:11:09.284Z",
     "cssUpdated": "2026-11-27T19:28:11.236Z",
-    "cssVisits": 6511843,
-    "cssPlaying": 40,
-    "cssFavorites": 35963,
-    "groupMembers": 46853,
+    "cssVisits": 6519230,
+    "cssPlaying": 24,
+    "cssFavorites": 35980,
+    "groupMembers": 46868,
     "devGroupMembers": 33,
     "p26Listing": "-Project 2026 (2026) — To be announced.",
     "devGroupWip": [
@@ -166,6 +166,16 @@
     }
   ],
   "runs": [
+    {
+      "at": "2026-11-30T08:16:53.957Z",
+      "ok": true,
+      "partial": false,
+      "changes": 0,
+      "errors": [],
+      "via": "schedule",
+      "committed": true,
+      "reason": "daily refresh"
+    },
     {
       "at": "2026-11-29T07:23:46.045Z",
       "ok": true,
@@ -462,9 +472,9 @@
       "name": "[🦃SALE!] Cruise Ship Simulator",
       "updated": "2026-11-27T19:28:11.236Z",
       "created": "2024-04-21T05:03:47.783Z",
-      "visits": 6511843,
-      "playing": 40,
-      "favorites": 35963,
+      "visits": 6519230,
+      "playing": 24,
+      "favorites": 35980,
       "maxPlayers": 15
     },
     "test": {
@@ -486,12 +496,12 @@
       "maxPlayers": 50
     },
     "cssVotes": {
-      "up": 9790,
+      "up": 9800,
       "down": 2856
     },
     "mainGroup": {
       "name": "Tableboard Studios",
-      "members": 46853,
+      "members": 46868,
       "description": "--------------------------------------------------------------------\nHere at Tableboard Studios, we create enjoyable maritime games you may enjoy for countless hours and give you a memorable experience.\n--------------------------------------------------------------------\nCurrent Games: \n-Cruise Ship Simulator (2025)\nhttps://www.roblox.com/games/17234598656/Cruise-Ship-Simulator\n\n-Project 2026 (2026)\nTo be announced.\n--------------------------------------------------------------------\nDiscontinued Games: \n-Cruise Line Simulator: A New Era\nhttps://www.roblox.com/games/11955907947/Cruise-Line-Simulator-A-New-Era\n\n-Cruise Line Simulator: Classic\nhttps://www.roblox.com/games/6834929523/Cruise-Line-Simulator",
       "shout": null,
       "p26": "-Project 2026 (2026) — To be announced."
@@ -766,6 +776,13 @@
       "playing": 40,
       "favorites": 35963,
       "members": 46853
+    },
+    {
+      "at": "2026-11-30T08:16:53.957Z",
+      "visits": 6519230,
+      "playing": 24,
+      "favorites": 35980,
+      "members": 46868
     }
   ]
 }
