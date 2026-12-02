@@ -417,6 +417,15 @@
       "title": "Cruise Ship Simulator renamed",
       "text": "The place's name changed from “[SALE!] Cruise Ship Simulator” to “[🦃SALE!] Cruise Ship Simulator”.",
       "source": "css"
+    },
+    {
+      "date": "2026-12-02",
+      "added": "2026-12-02T02:22:26.074Z",
+      "type": "evidence",
+      "auto": true,
+      "title": "Project 2026 Testing Server updated",
+      "text": "Roblox now shows Project 2026 Testing Server as last updated at 01:21 UTC on 2 Dec 2026 (previous check: 27 Nov 2026).",
+      "source": "testserver"
     }
   ],
   "stats": {
@@ -424,17 +433,17 @@
     "placeId": 17234598656,
     "testUniverseId": 9312735138,
     "buildUniverseId": 10764157170,
-    "readDate": "2026-11-30",
-    "visits": 6519230,
-    "favorites": 35980,
-    "playing": 24,
-    "upVotes": 9800,
-    "downVotes": 2856,
+    "readDate": "2026-12-02",
+    "visits": 6527908,
+    "favorites": 35997,
+    "playing": 41,
+    "upVotes": 9809,
+    "downVotes": 2858,
     "maxPlayers": 15,
     "created": "2024-04-21",
     "updated": "2026-11-27",
-    "groupMembers": 46868,
-    "testUpdated": "2026-11-27",
+    "groupMembers": 46877,
+    "testUpdated": "2026-12-02",
     "buildUpdated": "2026-11-05"
   },
   "sources": [

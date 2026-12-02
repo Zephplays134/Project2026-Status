@@ -1,18 +1,18 @@
 {
   "schema": 1,
   "about": "Written by scripts/check.mjs (GitHub Actions, every 6 hours). Watched values, what changed, attention flags. The three headline answers are never changed automatically.",
-  "lastRun": "2026-11-30T08:16:53.957Z",
+  "lastRun": "2026-12-02T02:22:26.074Z",
   "lastRunOk": true,
-  "lastCommittedRun": "2026-11-30T08:16:53.957Z",
+  "lastCommittedRun": "2026-12-02T02:22:26.074Z",
   "schedule": "every 6 hours (cron 17 */6 * * *, UTC) + manual runs",
   "watched": {
-    "testUpdated": "2026-11-27T17:11:18.02Z",
+    "testUpdated": "2026-12-02T01:21:21.945Z",
     "buildUpdated": "2026-11-05T00:11:09.284Z",
     "cssUpdated": "2026-11-27T19:28:11.236Z",
-    "cssVisits": 6519230,
-    "cssPlaying": 24,
-    "cssFavorites": 35980,
-    "groupMembers": 46868,
+    "cssVisits": 6527908,
+    "cssPlaying": 41,
+    "cssFavorites": 35997,
+    "groupMembers": 46877,
     "devGroupMembers": 33,
     "p26Listing": "-Project 2026 (2026) — To be announced.",
     "devGroupWip": [
@@ -28,6 +28,14 @@
   },
   "attention": [],
   "changes": [
+    {
+      "at": "2026-12-02T02:22:26.074Z",
+      "kind": "place-updated",
+      "type": "evidence",
+      "title": "Project 2026 Testing Server updated",
+      "text": "Roblox now shows Project 2026 Testing Server as last updated at 01:21 UTC on 2 Dec 2026 (previous check: 27 Nov 2026).",
+      "source": "testserver"
+    },
     {
       "at": "2026-11-27T21:14:42.078Z",
       "kind": "place-updated",
@@ -166,6 +174,16 @@
     }
   ],
   "runs": [
+    {
+      "at": "2026-12-02T02:22:26.074Z",
+      "ok": true,
+      "partial": false,
+      "changes": 1,
+      "errors": [],
+      "via": "schedule",
+      "committed": true,
+      "reason": "1 change(s)"
+    },
     {
       "at": "2026-11-30T08:16:53.957Z",
       "ok": true,
@@ -472,14 +490,14 @@
       "name": "[🦃SALE!] Cruise Ship Simulator",
       "updated": "2026-11-27T19:28:11.236Z",
       "created": "2024-04-21T05:03:47.783Z",
-      "visits": 6519230,
-      "playing": 24,
-      "favorites": 35980,
+      "visits": 6527908,
+      "playing": 41,
+      "favorites": 35997,
       "maxPlayers": 15
     },
     "test": {
       "name": "Project 2026 Testing Server",
-      "updated": "2026-11-27T17:11:18.02Z",
+      "updated": "2026-12-02T01:21:21.945Z",
       "created": "2025-12-07T01:27:35.247Z",
       "visits": 54,
       "playing": 0,
@@ -496,12 +514,12 @@
       "maxPlayers": 50
     },
     "cssVotes": {
-      "up": 9800,
-      "down": 2856
+      "up": 9809,
+      "down": 2858
     },
     "mainGroup": {
       "name": "Tableboard Studios",
-      "members": 46868,
+      "members": 46877,
       "description": "--------------------------------------------------------------------\nHere at Tableboard Studios, we create enjoyable maritime games you may enjoy for countless hours and give you a memorable experience.\n--------------------------------------------------------------------\nCurrent Games: \n-Cruise Ship Simulator (2025)\nhttps://www.roblox.com/games/17234598656/Cruise-Ship-Simulator\n\n-Project 2026 (2026)\nTo be announced.\n--------------------------------------------------------------------\nDiscontinued Games: \n-Cruise Line Simulator: A New Era\nhttps://www.roblox.com/games/11955907947/Cruise-Line-Simulator-A-New-Era\n\n-Cruise Line Simulator: Classic\nhttps://www.roblox.com/games/6834929523/Cruise-Line-Simulator",
       "shout": null,
       "p26": "-Project 2026 (2026) — To be announced."
@@ -783,6 +801,13 @@
       "playing": 24,
       "favorites": 35980,
       "members": 46868
+    },
+    {
+      "at": "2026-12-02T02:22:26.074Z",
+      "visits": 6527908,
+      "playing": 41,
+      "favorites": 35997,
+      "members": 46877
     }
   ]
 }
