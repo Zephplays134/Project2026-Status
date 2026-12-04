@@ -444,6 +444,42 @@
       "title": "Cruise Ship Simulator renamed",
       "text": "The place's name changed from “[🦃SALE!] Cruise Ship Simulator” to “Cruise Ship Simulator”.",
       "source": "css"
+    },
+    {
+      "date": "2026-12-03",
+      "added": "2026-12-04T07:54:33.874Z",
+      "type": "evidence",
+      "auto": true,
+      "title": "Project 2026 Testing Server updated",
+      "text": "Roblox now shows Project 2026 Testing Server as last updated at 15:49 UTC on 3 Dec 2026 (previous check: 2 Dec 2026).",
+      "source": "testserver"
+    },
+    {
+      "date": "2026-12-04",
+      "added": "2026-12-04T07:54:33.874Z",
+      "type": "evidence",
+      "auto": true,
+      "title": "Project 2026 Testing Server renamed",
+      "text": "The place's name changed from “Project 2026 Testing Server” to “Project 2027 Testing Server”.",
+      "source": "testserver"
+    },
+    {
+      "date": "2026-12-04",
+      "added": "2026-12-04T07:54:33.874Z",
+      "type": "game",
+      "auto": true,
+      "title": "Cruise Ship Simulator updated",
+      "text": "Roblox now shows Cruise Ship Simulator as last updated at 00:54 UTC on 4 Dec 2026 (previous check: 2 Dec 2026).",
+      "source": "css"
+    },
+    {
+      "date": "2026-12-04",
+      "added": "2026-12-04T07:54:33.874Z",
+      "type": "official",
+      "auto": true,
+      "title": "Official group description changed",
+      "text": "Removed “-Project 2026 (2026)”; added “-Project 2027 (2027)”.",
+      "source": "group"
     }
   ],
   "stats": {
@@ -451,17 +487,17 @@
     "placeId": 17234598656,
     "testUniverseId": 9312735138,
     "buildUniverseId": 10764157170,
-    "readDate": "2026-12-03",
-    "visits": 6533432,
-    "favorites": 36003,
-    "playing": 12,
-    "upVotes": 9813,
+    "readDate": "2026-12-04",
+    "visits": 6538660,
+    "favorites": 36013,
+    "playing": 22,
+    "upVotes": 9814,
     "downVotes": 2858,
     "maxPlayers": 15,
     "created": "2024-04-21",
-    "updated": "2026-12-02",
-    "groupMembers": 46877,
-    "testUpdated": "2026-12-02",
+    "updated": "2026-12-04",
+    "groupMembers": 46886,
+    "testUpdated": "2026-12-03",
     "buildUpdated": "2026-11-05"
   },
   "sources": [
