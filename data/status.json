@@ -525,6 +525,24 @@
       "title": "Cruise Ship Simulator updated",
       "text": "Roblox now shows Cruise Ship Simulator as last updated at 00:04 UTC on 8 Dec 2026 (previous check: 7 Dec 2026).",
       "source": "css"
+    },
+    {
+      "date": "2026-12-08",
+      "added": "2026-12-08T18:20:06.056Z",
+      "type": "evidence",
+      "auto": true,
+      "title": "P26 Building Systems Development updated",
+      "text": "Roblox now shows P26 Building Systems Development as last updated at 16:30 UTC on 8 Dec 2026 (previous check: 5 Nov 2026).",
+      "source": "buildplace"
+    },
+    {
+      "date": "2026-12-08",
+      "added": "2026-12-08T18:20:06.056Z",
+      "type": "evidence",
+      "auto": true,
+      "title": "P26 Building Systems Development renamed",
+      "text": "The place's name changed from “P26 Building Systems Development” to “Project 2027 Build System Development”.",
+      "source": "buildplace"
     }
   ],
   "stats": {
@@ -533,17 +551,17 @@
     "testUniverseId": 9312735138,
     "buildUniverseId": 10764157170,
     "readDate": "2026-12-08",
-    "visits": 6569435,
-    "favorites": 36073,
-    "playing": 63,
-    "upVotes": 9839,
-    "downVotes": 2863,
+    "visits": 6572767,
+    "favorites": 36083,
+    "playing": 44,
+    "upVotes": 9842,
+    "downVotes": 2864,
     "maxPlayers": 15,
     "created": "2024-04-21",
     "updated": "2026-12-08",
-    "groupMembers": 46949,
+    "groupMembers": 46954,
     "testUpdated": "2026-12-06",
-    "buildUpdated": "2026-11-05"
+    "buildUpdated": "2026-12-08"
   },
   "sources": [
     {
