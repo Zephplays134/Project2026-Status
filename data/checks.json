@@ -1,32 +1,37 @@
 {
   "schema": 1,
   "about": "Written by scripts/check.mjs (GitHub Actions, every 6 hours). Watched values, what changed, attention flags. The three headline answers are never changed automatically.",
-  "lastRun": "2026-12-08T18:20:06.056Z",
+  "lastRun": "2026-12-09T11:16:57.730Z",
   "lastRunOk": true,
-  "lastCommittedRun": "2026-12-08T18:20:06.056Z",
+  "lastCommittedRun": "2026-12-09T11:16:57.730Z",
   "schedule": "every 6 hours (cron 17 */6 * * *, UTC) + manual runs",
   "watched": {
     "testUpdated": "2026-12-06T20:27:35.081Z",
     "buildUpdated": "2026-12-08T16:30:38.624Z",
-    "cssUpdated": "2026-12-08T00:04:15.369Z",
-    "cssVisits": 6572767,
-    "cssPlaying": 44,
-    "cssFavorites": 36083,
-    "groupMembers": 46954,
+    "cssUpdated": "2026-12-09T01:24:40.959Z",
+    "cssVisits": 6576769,
+    "cssPlaying": 29,
+    "cssFavorites": 36095,
+    "groupMembers": 46962,
     "devGroupMembers": 32,
     "p26Listing": null,
     "devGroupWip": [
       "Project 2027 (Release: TBA)",
       "Cruise Ship Simulator"
     ],
-    "founderProjects": [
-      "Project 2026",
-      "Cruise Ship Simulator"
-    ],
+    "founderProjects": [],
     "mainGames": 3,
     "devGames": 5
   },
   "attention": [
+    {
+      "raisedAt": "2026-12-09T11:16:57.730Z",
+      "resolved": false,
+      "id": "profile-p26-2026-12-09",
+      "level": "high",
+      "title": "Project 2026 left the founder's current projects",
+      "text": "Check whether it shipped, was renamed or was dropped."
+    },
     {
       "raisedAt": "2026-12-08T18:20:06.056Z",
       "resolved": false,
@@ -53,6 +58,22 @@
     }
   ],
   "changes": [
+    {
+      "at": "2026-12-09T11:16:57.730Z",
+      "kind": "place-updated",
+      "type": "game",
+      "title": "Cruise Ship Simulator updated",
+      "text": "Roblox now shows Cruise Ship Simulator as last updated at 01:24 UTC on 9 Dec 2026 (previous check: 8 Dec 2026).",
+      "source": "css"
+    },
+    {
+      "at": "2026-12-09T11:16:57.730Z",
+      "kind": "projects",
+      "type": "official",
+      "title": "Bryce_TBS's current projects changed",
+      "text": "Profile now lists: (none). Before: “Project 2026”, “Cruise Ship Simulator”.",
+      "source": "profile"
+    },
     {
       "at": "2026-12-08T18:20:06.056Z",
       "kind": "place-updated",
@@ -303,6 +324,16 @@
     }
   ],
   "runs": [
+    {
+      "at": "2026-12-09T11:16:57.730Z",
+      "ok": true,
+      "partial": false,
+      "changes": 2,
+      "errors": [],
+      "via": "schedule",
+      "committed": true,
+      "reason": "2 change(s)"
+    },
     {
       "at": "2026-12-08T18:20:06.056Z",
       "ok": true,
@@ -687,11 +718,11 @@
   "values": {
     "css": {
       "name": "[NEW SHIP + PORT!] Cruise Ship Simulator",
-      "updated": "2026-12-08T00:04:15.369Z",
+      "updated": "2026-12-09T01:24:40.959Z",
       "created": "2024-04-21T05:03:47.783Z",
-      "visits": 6572767,
-      "playing": 44,
-      "favorites": 36083,
+      "visits": 6576769,
+      "playing": 29,
+      "favorites": 36095,
       "maxPlayers": 15
     },
     "test": {
@@ -713,12 +744,12 @@
       "maxPlayers": 50
     },
     "cssVotes": {
-      "up": 9842,
-      "down": 2864
+      "up": 9844,
+      "down": 2866
     },
     "mainGroup": {
       "name": "Tableboard Studios",
-      "members": 46954,
+      "members": 46962,
       "description": "--------------------------------------------------------------------\nHere at Tableboard Studios, we create enjoyable maritime games you may enjoy for countless hours and give you a memorable experience.\n--------------------------------------------------------------------\nCurrent Games: \n-Cruise Ship Simulator (2025)\nhttps://www.roblox.com/games/17234598656/Cruise-Ship-Simulator\n\n-Project 2027 (2027)\nTo be announced.\n--------------------------------------------------------------------\nDiscontinued Games: \n-Cruise Line Simulator: A New Era\nhttps://www.roblox.com/games/11955907947/Cruise-Line-Simulator-A-New-Era\n\n-Cruise Line Simulator: Classic\nhttps://www.roblox.com/games/6834929523/Cruise-Line-Simulator",
       "shout": null,
       "p26": null
@@ -731,10 +762,7 @@
     },
     "founder": {
       "name": "Bryce_TBS",
-      "projects": [
-        "Project 2026",
-        "Cruise Ship Simulator"
-      ]
+      "projects": []
     },
     "mainGames": [
       {
@@ -1056,6 +1084,13 @@
       "playing": 44,
       "favorites": 36083,
       "members": 46954
+    },
+    {
+      "at": "2026-12-09T11:16:57.730Z",
+      "visits": 6576769,
+      "playing": 29,
+      "favorites": 36095,
+      "members": 46962
     }
   ]
 }
