@@ -561,6 +561,15 @@
       "title": "Bryce_TBS's current projects changed",
       "text": "Profile now lists: (none). Before: “Project 2026”, “Cruise Ship Simulator”.",
       "source": "profile"
+    },
+    {
+      "date": "2026-12-11",
+      "added": "2026-12-12T09:31:16.523Z",
+      "type": "game",
+      "auto": true,
+      "title": "Cruise Ship Simulator updated",
+      "text": "Roblox now shows Cruise Ship Simulator as last updated at 23:16 UTC on 11 Dec 2026 (previous check: 9 Dec 2026).",
+      "source": "css"
     }
   ],
   "stats": {
@@ -568,16 +577,16 @@
     "placeId": 17234598656,
     "testUniverseId": 9312735138,
     "buildUniverseId": 10764157170,
-    "readDate": "2026-12-10",
-    "visits": 6586123,
-    "favorites": 36109,
-    "playing": 62,
-    "upVotes": 9850,
+    "readDate": "2026-12-12",
+    "visits": 6596140,
+    "favorites": 36131,
+    "playing": 43,
+    "upVotes": 9856,
     "downVotes": 2866,
     "maxPlayers": 15,
     "created": "2024-04-21",
-    "updated": "2026-12-09",
-    "groupMembers": 46970,
+    "updated": "2026-12-11",
+    "groupMembers": 46980,
     "testUpdated": "2026-12-06",
     "buildUpdated": "2026-12-08"
   },
