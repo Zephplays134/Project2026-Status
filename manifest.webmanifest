@@ -1,0 +1,22 @@
+{
+  "name": "Project 2026 Status — Tableboard Tracker",
+  "short_name": "P26 Status",
+  "description": "Fan-run tracker for public Project 2026 and Project 2027 evidence.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#061325",
+  "theme_color": "#061325",
+  "icons": [
+    {
+      "src": "assets/favicon-32.png",
+      "sizes": "32x32",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ]
+}
