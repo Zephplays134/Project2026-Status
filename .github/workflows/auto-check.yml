@@ -1,12 +1,12 @@
 # Project 2026 Status — automatic check
-# Every 6 hours GitHub runs scripts/check.mjs, which reads Roblox's public APIs (no secrets),
+# Every 3 hours GitHub runs scripts/check.mjs, which reads Roblox's public APIs (no secrets),
 # writes data/checks.json and, when something meaningful changed, adds an "Auto-detected"
 # entry to the updates log in data/status.json. The bot never changes the three YES/NO answers.
 name: Auto-check
 
 on:
   schedule:
-    - cron: "17 */6 * * *"   # 00:17, 06:17, 12:17, 18:17 UTC
+    - cron: "17 */3 * * *"   # every 3 hours at :17 UTC (8 checks/day)
   workflow_dispatch:
     inputs:
       force_commit:
