@@ -1,18 +1,18 @@
 {
   "schema": 1,
   "about": "Written by scripts/check.mjs (GitHub Actions, every 6 hours). Watched values, what changed, attention flags. The three headline answers are never changed automatically.",
-  "lastRun": "2026-12-18T09:29:27.132Z",
+  "lastRun": "2026-12-18T17:41:05.093Z",
   "lastRunOk": true,
-  "lastCommittedRun": "2026-12-18T09:29:27.132Z",
+  "lastCommittedRun": "2026-12-18T17:41:05.093Z",
   "schedule": "every 6 hours (cron 17 */6 * * *, UTC) + manual runs",
   "watched": {
-    "testUpdated": "2026-12-18T09:28:11.981Z",
+    "testUpdated": "2026-12-18T17:36:09.871Z",
     "buildUpdated": "2026-12-08T16:30:38.624Z",
-    "cssUpdated": "2026-12-15T01:52:14.599Z",
-    "cssVisits": 6632571,
-    "cssPlaying": 25,
+    "cssUpdated": "2026-12-18T16:26:03.277Z",
+    "cssVisits": 6634666,
+    "cssPlaying": 49,
     "cssFavorites": 36197,
-    "groupMembers": 47027,
+    "groupMembers": 47033,
     "devGroupMembers": 33,
     "p26Listing": null,
     "devGroupWip": [
@@ -58,6 +58,22 @@
     }
   ],
   "changes": [
+    {
+      "at": "2026-12-18T17:41:05.093Z",
+      "kind": "place-updated",
+      "type": "evidence",
+      "title": "Project 2026 Testing Server updated",
+      "text": "Roblox now shows Project 2026 Testing Server as last updated at 17:36 UTC on 18 Dec 2026 (previous check: 18 Dec 2026).",
+      "source": "testserver"
+    },
+    {
+      "at": "2026-12-18T17:41:05.093Z",
+      "kind": "place-updated",
+      "type": "game",
+      "title": "Cruise Ship Simulator updated",
+      "text": "Roblox now shows Cruise Ship Simulator as last updated at 16:26 UTC on 18 Dec 2026 (previous check: 15 Dec 2026).",
+      "source": "css"
+    },
     {
       "at": "2026-12-18T09:29:27.132Z",
       "kind": "place-updated",
@@ -420,6 +436,16 @@
     }
   ],
   "runs": [
+    {
+      "at": "2026-12-18T17:41:05.093Z",
+      "ok": true,
+      "partial": false,
+      "changes": 2,
+      "errors": [],
+      "via": "schedule",
+      "committed": true,
+      "reason": "2 change(s)"
+    },
     {
       "at": "2026-12-18T09:29:27.132Z",
       "ok": true,
@@ -809,31 +835,21 @@
       "via": "schedule",
       "committed": true,
       "reason": "daily refresh"
-    },
-    {
-      "at": "2026-11-08T05:58:40.179Z",
-      "ok": true,
-      "partial": false,
-      "changes": 0,
-      "errors": [],
-      "via": "schedule",
-      "committed": true,
-      "reason": "daily refresh"
     }
   ],
   "values": {
     "css": {
       "name": "Cruise Ship Simulator",
-      "updated": "2026-12-15T01:52:14.599Z",
+      "updated": "2026-12-18T16:26:03.277Z",
       "created": "2024-04-21T05:03:47.783Z",
-      "visits": 6632571,
-      "playing": 25,
+      "visits": 6634666,
+      "playing": 49,
       "favorites": 36197,
       "maxPlayers": 15
     },
     "test": {
       "name": "Project 2027 Testing Server",
-      "updated": "2026-12-18T09:28:11.981Z",
+      "updated": "2026-12-18T17:36:09.871Z",
       "created": "2025-12-07T01:27:35.247Z",
       "visits": 74,
       "playing": 0,
@@ -850,12 +866,12 @@
       "maxPlayers": 50
     },
     "cssVotes": {
-      "up": 9882,
-      "down": 2871
+      "up": 9883,
+      "down": 2872
     },
     "mainGroup": {
       "name": "Tableboard Studios",
-      "members": 47027,
+      "members": 47033,
       "description": "--------------------------------------------------------------------\nHere at Tableboard Studios, we create enjoyable maritime games you may enjoy for countless hours and give you a memorable experience.\n--------------------------------------------------------------------\nCurrent Games: \n-Cruise Ship Simulator (2025)\nhttps://www.roblox.com/games/17234598656/Cruise-Ship-Simulator\n\n-Project 2027 (2027)\nTo be announced.\n--------------------------------------------------------------------\nDiscontinued Games: \n-Cruise Line Simulator: A New Era\nhttps://www.roblox.com/games/11955907947/Cruise-Line-Simulator-A-New-Era\n\n-Cruise Line Simulator: Classic\nhttps://www.roblox.com/games/6834929523/Cruise-Line-Simulator",
       "shout": null,
       "p26": null
@@ -1274,6 +1290,13 @@
       "playing": 25,
       "favorites": 36197,
       "members": 47027
+    },
+    {
+      "at": "2026-12-18T17:41:05.093Z",
+      "visits": 6634666,
+      "playing": 49,
+      "favorites": 36197,
+      "members": 47033
     }
   ]
 }
