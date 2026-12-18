@@ -660,6 +660,15 @@
       "title": "Project 2026 Testing Server updated",
       "text": "Roblox now shows Project 2026 Testing Server as last updated at 00:25 UTC on 18 Dec 2026 (previous check: 17 Dec 2026).",
       "source": "testserver"
+    },
+    {
+      "date": "2026-12-18",
+      "added": "2026-12-18T09:29:27.132Z",
+      "type": "evidence",
+      "auto": true,
+      "title": "Project 2026 Testing Server updated",
+      "text": "Roblox now shows Project 2026 Testing Server as last updated at 09:28 UTC on 18 Dec 2026 (previous check: 18 Dec 2026).",
+      "source": "testserver"
     }
   ],
   "stats": {
@@ -668,11 +677,11 @@
     "testUniverseId": 9312735138,
     "buildUniverseId": 10764157170,
     "readDate": "2026-12-18",
-    "visits": 6630799,
-    "favorites": 36193,
-    "playing": 58,
-    "upVotes": 9881,
-    "downVotes": 2870,
+    "visits": 6632571,
+    "favorites": 36197,
+    "playing": 25,
+    "upVotes": 9882,
+    "downVotes": 2871,
     "maxPlayers": 15,
     "created": "2024-04-21",
     "updated": "2026-12-15",

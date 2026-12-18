@@ -1,17 +1,17 @@
 {
   "schema": 1,
   "about": "Written by scripts/check.mjs (GitHub Actions, every 6 hours). Watched values, what changed, attention flags. The three headline answers are never changed automatically.",
-  "lastRun": "2026-12-18T00:30:38.416Z",
+  "lastRun": "2026-12-18T09:29:27.132Z",
   "lastRunOk": true,
-  "lastCommittedRun": "2026-12-18T00:30:38.416Z",
+  "lastCommittedRun": "2026-12-18T09:29:27.132Z",
   "schedule": "every 6 hours (cron 17 */6 * * *, UTC) + manual runs",
   "watched": {
-    "testUpdated": "2026-12-18T00:25:42.891Z",
+    "testUpdated": "2026-12-18T09:28:11.981Z",
     "buildUpdated": "2026-12-08T16:30:38.624Z",
     "cssUpdated": "2026-12-15T01:52:14.599Z",
-    "cssVisits": 6630799,
-    "cssPlaying": 58,
-    "cssFavorites": 36193,
+    "cssVisits": 6632571,
+    "cssPlaying": 25,
+    "cssFavorites": 36197,
     "groupMembers": 47027,
     "devGroupMembers": 33,
     "p26Listing": null,
@@ -58,6 +58,14 @@
     }
   ],
   "changes": [
+    {
+      "at": "2026-12-18T09:29:27.132Z",
+      "kind": "place-updated",
+      "type": "evidence",
+      "title": "Project 2026 Testing Server updated",
+      "text": "Roblox now shows Project 2026 Testing Server as last updated at 09:28 UTC on 18 Dec 2026 (previous check: 18 Dec 2026).",
+      "source": "testserver"
+    },
     {
       "at": "2026-12-18T00:30:38.416Z",
       "kind": "place-updated",
@@ -412,6 +420,16 @@
     }
   ],
   "runs": [
+    {
+      "at": "2026-12-18T09:29:27.132Z",
+      "ok": true,
+      "partial": false,
+      "changes": 1,
+      "errors": [],
+      "via": "schedule",
+      "committed": true,
+      "reason": "1 change(s)"
+    },
     {
       "at": "2026-12-18T00:30:38.416Z",
       "ok": true,
@@ -801,16 +819,6 @@
       "via": "schedule",
       "committed": true,
       "reason": "daily refresh"
-    },
-    {
-      "at": "2026-11-07T05:56:56.707Z",
-      "ok": true,
-      "partial": false,
-      "changes": 2,
-      "errors": [],
-      "via": "schedule",
-      "committed": true,
-      "reason": "2 change(s)"
     }
   ],
   "values": {
@@ -818,14 +826,14 @@
       "name": "Cruise Ship Simulator",
       "updated": "2026-12-15T01:52:14.599Z",
       "created": "2024-04-21T05:03:47.783Z",
-      "visits": 6630799,
-      "playing": 58,
-      "favorites": 36193,
+      "visits": 6632571,
+      "playing": 25,
+      "favorites": 36197,
       "maxPlayers": 15
     },
     "test": {
       "name": "Project 2027 Testing Server",
-      "updated": "2026-12-18T00:25:42.891Z",
+      "updated": "2026-12-18T09:28:11.981Z",
       "created": "2025-12-07T01:27:35.247Z",
       "visits": 74,
       "playing": 0,
@@ -842,8 +850,8 @@
       "maxPlayers": 50
     },
     "cssVotes": {
-      "up": 9881,
-      "down": 2870
+      "up": 9882,
+      "down": 2871
     },
     "mainGroup": {
       "name": "Tableboard Studios",
@@ -1258,6 +1266,13 @@
       "visits": 6630799,
       "playing": 58,
       "favorites": 36193,
+      "members": 47027
+    },
+    {
+      "at": "2026-12-18T09:29:27.132Z",
+      "visits": 6632571,
+      "playing": 25,
+      "favorites": 36197,
       "members": 47027
     }
   ]
