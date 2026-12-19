@@ -1,18 +1,18 @@
 {
   "schema": 1,
   "about": "Written by scripts/check.mjs (GitHub Actions, every 6 hours). Watched values, what changed, attention flags. The three headline answers are never changed automatically.",
-  "lastRun": "2026-12-19T05:03:41.422Z",
+  "lastRun": "2026-12-19T16:58:46.743Z",
   "lastRunOk": true,
-  "lastCommittedRun": "2026-12-19T05:03:41.422Z",
+  "lastCommittedRun": "2026-12-19T16:58:46.743Z",
   "schedule": "every 6 hours (cron 17 */6 * * *, UTC) + manual runs",
   "watched": {
-    "testUpdated": "2026-12-19T03:49:45.238Z",
+    "testUpdated": "2026-12-19T12:31:02.146Z",
     "buildUpdated": "2026-12-08T16:30:38.624Z",
     "cssUpdated": "2026-12-18T16:26:03.277Z",
-    "cssVisits": 6638207,
-    "cssPlaying": 41,
-    "cssFavorites": 36204,
-    "groupMembers": 47035,
+    "cssVisits": 6641868,
+    "cssPlaying": 84,
+    "cssFavorites": 36207,
+    "groupMembers": 47039,
     "devGroupMembers": 34,
     "p26Listing": null,
     "devGroupWip": [
@@ -58,6 +58,14 @@
     }
   ],
   "changes": [
+    {
+      "at": "2026-12-19T16:58:46.743Z",
+      "kind": "place-updated",
+      "type": "evidence",
+      "title": "Project 2026 Testing Server updated",
+      "text": "Roblox now shows Project 2026 Testing Server as last updated at 12:31 UTC on 19 Dec 2026 (previous check: 19 Dec 2026).",
+      "source": "testserver"
+    },
     {
       "at": "2026-12-19T05:03:41.422Z",
       "kind": "place-updated",
@@ -453,6 +461,16 @@
   ],
   "runs": [
     {
+      "at": "2026-12-19T16:58:46.743Z",
+      "ok": true,
+      "partial": false,
+      "changes": 1,
+      "errors": [],
+      "via": "schedule",
+      "committed": true,
+      "reason": "1 change(s)"
+    },
+    {
       "at": "2026-12-19T05:03:41.422Z",
       "ok": true,
       "partial": false,
@@ -841,16 +859,6 @@
       "via": "schedule",
       "committed": true,
       "reason": "daily refresh"
-    },
-    {
-      "at": "2026-11-11T14:26:15.203Z",
-      "ok": true,
-      "partial": false,
-      "changes": 0,
-      "errors": [],
-      "via": "schedule",
-      "committed": true,
-      "reason": "daily refresh"
     }
   ],
   "values": {
@@ -858,14 +866,14 @@
       "name": "Cruise Ship Simulator",
       "updated": "2026-12-18T16:26:03.277Z",
       "created": "2024-04-21T05:03:47.783Z",
-      "visits": 6638207,
-      "playing": 41,
-      "favorites": 36204,
+      "visits": 6641868,
+      "playing": 84,
+      "favorites": 36207,
       "maxPlayers": 15
     },
     "test": {
       "name": "Project 2027 Testing Server",
-      "updated": "2026-12-19T03:49:45.238Z",
+      "updated": "2026-12-19T12:31:02.146Z",
       "created": "2025-12-07T01:27:35.247Z",
       "visits": 74,
       "playing": 0,
@@ -882,12 +890,12 @@
       "maxPlayers": 50
     },
     "cssVotes": {
-      "up": 9886,
+      "up": 9890,
       "down": 2872
     },
     "mainGroup": {
       "name": "Tableboard Studios",
-      "members": 47035,
+      "members": 47039,
       "description": "--------------------------------------------------------------------\nHere at Tableboard Studios, we create enjoyable maritime games you may enjoy for countless hours and give you a memorable experience.\n--------------------------------------------------------------------\nCurrent Games: \n-Cruise Ship Simulator (2025)\nhttps://www.roblox.com/games/17234598656/Cruise-Ship-Simulator\n\n-Project 2027 (2027)\nTo be announced.\n--------------------------------------------------------------------\nDiscontinued Games: \n-Cruise Line Simulator: A New Era\nhttps://www.roblox.com/games/11955907947/Cruise-Line-Simulator-A-New-Era\n\n-Cruise Line Simulator: Classic\nhttps://www.roblox.com/games/6834929523/Cruise-Line-Simulator",
       "shout": null,
       "p26": null
@@ -1327,6 +1335,13 @@
       "playing": 41,
       "favorites": 36204,
       "members": 47035
+    },
+    {
+      "at": "2026-12-19T16:58:46.743Z",
+      "visits": 6641868,
+      "playing": 84,
+      "favorites": 36207,
+      "members": 47039
     }
   ]
 }
