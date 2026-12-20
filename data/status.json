@@ -714,6 +714,15 @@
       "title": "Project 2026 Testing Server updated",
       "text": "Roblox now shows Project 2026 Testing Server as last updated at 12:31 UTC on 19 Dec 2026 (previous check: 19 Dec 2026).",
       "source": "testserver"
+    },
+    {
+      "date": "2026-12-20",
+      "added": "2026-12-20T17:17:07.699Z",
+      "type": "game",
+      "auto": true,
+      "title": "Cruise Ship Simulator updated",
+      "text": "Roblox now shows Cruise Ship Simulator as last updated at 13:44 UTC on 20 Dec 2026 (previous check: 18 Dec 2026).",
+      "source": "css"
     }
   ],
   "stats": {
@@ -721,16 +730,16 @@
     "placeId": 17234598656,
     "testUniverseId": 9312735138,
     "buildUniverseId": 10764157170,
-    "readDate": "2026-12-19",
-    "visits": 6641868,
-    "favorites": 36207,
-    "playing": 84,
-    "upVotes": 9890,
+    "readDate": "2026-12-20",
+    "visits": 6649424,
+    "favorites": 36215,
+    "playing": 64,
+    "upVotes": 9895,
     "downVotes": 2872,
     "maxPlayers": 15,
     "created": "2024-04-21",
-    "updated": "2026-12-18",
-    "groupMembers": 47039,
+    "updated": "2026-12-20",
+    "groupMembers": 47045,
     "testUpdated": "2026-12-19",
     "buildUpdated": "2026-12-08"
   },

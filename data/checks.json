@@ -1,18 +1,18 @@
 {
   "schema": 1,
   "about": "Written by scripts/check.mjs (GitHub Actions, every 6 hours). Watched values, what changed, attention flags. The three headline answers are never changed automatically.",
-  "lastRun": "2026-12-19T16:58:46.743Z",
+  "lastRun": "2026-12-20T17:17:07.699Z",
   "lastRunOk": true,
-  "lastCommittedRun": "2026-12-19T16:58:46.743Z",
+  "lastCommittedRun": "2026-12-20T17:17:07.699Z",
   "schedule": "every 6 hours (cron 17 */6 * * *, UTC) + manual runs",
   "watched": {
     "testUpdated": "2026-12-19T12:31:02.146Z",
     "buildUpdated": "2026-12-08T16:30:38.624Z",
-    "cssUpdated": "2026-12-18T16:26:03.277Z",
-    "cssVisits": 6641868,
-    "cssPlaying": 84,
-    "cssFavorites": 36207,
-    "groupMembers": 47039,
+    "cssUpdated": "2026-12-20T13:44:29.974Z",
+    "cssVisits": 6649424,
+    "cssPlaying": 64,
+    "cssFavorites": 36215,
+    "groupMembers": 47045,
     "devGroupMembers": 34,
     "p26Listing": null,
     "devGroupWip": [
@@ -58,6 +58,14 @@
     }
   ],
   "changes": [
+    {
+      "at": "2026-12-20T17:17:07.699Z",
+      "kind": "place-updated",
+      "type": "game",
+      "title": "Cruise Ship Simulator updated",
+      "text": "Roblox now shows Cruise Ship Simulator as last updated at 13:44 UTC on 20 Dec 2026 (previous check: 18 Dec 2026).",
+      "source": "css"
+    },
     {
       "at": "2026-12-19T16:58:46.743Z",
       "kind": "place-updated",
@@ -461,6 +469,16 @@
   ],
   "runs": [
     {
+      "at": "2026-12-20T17:17:07.699Z",
+      "ok": true,
+      "partial": false,
+      "changes": 1,
+      "errors": [],
+      "via": "schedule",
+      "committed": true,
+      "reason": "1 change(s)"
+    },
+    {
       "at": "2026-12-19T16:58:46.743Z",
       "ok": true,
       "partial": false,
@@ -849,33 +867,23 @@
       "via": "schedule",
       "committed": true,
       "reason": "daily refresh"
-    },
-    {
-      "at": "2026-11-12T15:12:00.979Z",
-      "ok": true,
-      "partial": false,
-      "changes": 0,
-      "errors": [],
-      "via": "schedule",
-      "committed": true,
-      "reason": "daily refresh"
     }
   ],
   "values": {
     "css": {
       "name": "Cruise Ship Simulator",
-      "updated": "2026-12-18T16:26:03.277Z",
+      "updated": "2026-12-20T13:44:29.974Z",
       "created": "2024-04-21T05:03:47.783Z",
-      "visits": 6641868,
-      "playing": 84,
-      "favorites": 36207,
+      "visits": 6649424,
+      "playing": 64,
+      "favorites": 36215,
       "maxPlayers": 15
     },
     "test": {
       "name": "Project 2027 Testing Server",
       "updated": "2026-12-19T12:31:02.146Z",
       "created": "2025-12-07T01:27:35.247Z",
-      "visits": 74,
+      "visits": 76,
       "playing": 0,
       "favorites": 5,
       "maxPlayers": 50
@@ -890,12 +898,12 @@
       "maxPlayers": 50
     },
     "cssVotes": {
-      "up": 9890,
+      "up": 9895,
       "down": 2872
     },
     "mainGroup": {
       "name": "Tableboard Studios",
-      "members": 47039,
+      "members": 47045,
       "description": "--------------------------------------------------------------------\nHere at Tableboard Studios, we create enjoyable maritime games you may enjoy for countless hours and give you a memorable experience.\n--------------------------------------------------------------------\nCurrent Games: \n-Cruise Ship Simulator (2025)\nhttps://www.roblox.com/games/17234598656/Cruise-Ship-Simulator\n\n-Project 2027 (2027)\nTo be announced.\n--------------------------------------------------------------------\nDiscontinued Games: \n-Cruise Line Simulator: A New Era\nhttps://www.roblox.com/games/11955907947/Cruise-Line-Simulator-A-New-Era\n\n-Cruise Line Simulator: Classic\nhttps://www.roblox.com/games/6834929523/Cruise-Line-Simulator",
       "shout": null,
       "p26": null
@@ -1342,6 +1350,13 @@
       "playing": 84,
       "favorites": 36207,
       "members": 47039
+    },
+    {
+      "at": "2026-12-20T17:17:07.699Z",
+      "visits": 6649424,
+      "playing": 64,
+      "favorites": 36215,
+      "members": 47045
     }
   ]
 }
