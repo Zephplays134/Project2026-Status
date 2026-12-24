@@ -732,6 +732,33 @@
       "title": "Cruise Ship Simulator updated",
       "text": "Roblox now shows Cruise Ship Simulator as last updated at 04:49 UTC on 24 Dec 2026 (previous check: 20 Dec 2026).",
       "source": "css"
+    },
+    {
+      "date": "2026-12-24",
+      "added": "2026-12-24T18:42:49.020Z",
+      "type": "evidence",
+      "auto": true,
+      "title": "Project 2026 Testing Server updated",
+      "text": "Roblox now shows Project 2026 Testing Server as last updated at 17:09 UTC on 24 Dec 2026 (previous check: 19 Dec 2026).",
+      "source": "testserver"
+    },
+    {
+      "date": "2026-12-24",
+      "added": "2026-12-24T18:42:49.020Z",
+      "type": "game",
+      "auto": true,
+      "title": "Cruise Ship Simulator updated",
+      "text": "Roblox now shows Cruise Ship Simulator as last updated at 18:38 UTC on 24 Dec 2026 (previous check: 24 Dec 2026).",
+      "source": "css"
+    },
+    {
+      "date": "2026-12-24",
+      "added": "2026-12-24T18:42:49.020Z",
+      "type": "evidence",
+      "auto": true,
+      "title": "Cruise Ship Simulator renamed",
+      "text": "The place's name changed from “Cruise Ship Simulator” to “(REALISM UPDATE!) Cruise Ship Simulator”.",
+      "source": "css"
     }
   ],
   "stats": {
@@ -740,16 +767,16 @@
     "testUniverseId": 9312735138,
     "buildUniverseId": 10764157170,
     "readDate": "2026-12-24",
-    "visits": 6675097,
-    "favorites": 36291,
-    "playing": 28,
-    "upVotes": 9920,
-    "downVotes": 2876,
+    "visits": 6679518,
+    "favorites": 36292,
+    "playing": 113,
+    "upVotes": 9922,
+    "downVotes": 2875,
     "maxPlayers": 15,
     "created": "2024-04-21",
     "updated": "2026-12-24",
-    "groupMembers": 47081,
-    "testUpdated": "2026-12-19",
+    "groupMembers": 47092,
+    "testUpdated": "2026-12-24",
     "buildUpdated": "2026-12-08"
   },
   "sources": [
