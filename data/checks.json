@@ -1,17 +1,17 @@
 {
   "schema": 1,
   "about": "Written by scripts/check.mjs (GitHub Actions, every 6 hours). Watched values, what changed, attention flags. The three headline answers are never changed automatically.",
-  "lastRun": "2026-12-24T01:25:07.091Z",
+  "lastRun": "2026-12-24T10:14:15.882Z",
   "lastRunOk": true,
-  "lastCommittedRun": "2026-12-24T01:25:07.091Z",
+  "lastCommittedRun": "2026-12-24T10:14:15.882Z",
   "schedule": "every 6 hours (cron 17 */6 * * *, UTC) + manual runs",
   "watched": {
     "testUpdated": "2026-12-19T12:31:02.146Z",
     "buildUpdated": "2026-12-08T16:30:38.624Z",
-    "cssUpdated": "2026-12-20T13:44:29.974Z",
-    "cssVisits": 6673085,
-    "cssPlaying": 66,
-    "cssFavorites": 36281,
+    "cssUpdated": "2026-12-24T04:49:31.022Z",
+    "cssVisits": 6675097,
+    "cssPlaying": 28,
+    "cssFavorites": 36291,
     "groupMembers": 47081,
     "devGroupMembers": 34,
     "p26Listing": null,
@@ -58,6 +58,14 @@
     }
   ],
   "changes": [
+    {
+      "at": "2026-12-24T10:14:15.882Z",
+      "kind": "place-updated",
+      "type": "game",
+      "title": "Cruise Ship Simulator updated",
+      "text": "Roblox now shows Cruise Ship Simulator as last updated at 04:49 UTC on 24 Dec 2026 (previous check: 20 Dec 2026).",
+      "source": "css"
+    },
     {
       "at": "2026-12-20T17:17:07.699Z",
       "kind": "place-updated",
@@ -469,6 +477,16 @@
   ],
   "runs": [
     {
+      "at": "2026-12-24T10:14:15.882Z",
+      "ok": true,
+      "partial": false,
+      "changes": 1,
+      "errors": [],
+      "via": "schedule",
+      "committed": true,
+      "reason": "1 change(s)"
+    },
+    {
       "at": "2026-12-24T01:25:07.091Z",
       "ok": true,
       "partial": false,
@@ -857,26 +875,16 @@
       "via": "schedule",
       "committed": true,
       "reason": "2 change(s)"
-    },
-    {
-      "at": "2026-11-17T07:53:25.916Z",
-      "ok": true,
-      "partial": false,
-      "changes": 0,
-      "errors": [],
-      "via": "schedule",
-      "committed": true,
-      "reason": "daily refresh"
     }
   ],
   "values": {
     "css": {
       "name": "Cruise Ship Simulator",
-      "updated": "2026-12-20T13:44:29.974Z",
+      "updated": "2026-12-24T04:49:31.022Z",
       "created": "2024-04-21T05:03:47.783Z",
-      "visits": 6673085,
-      "playing": 66,
-      "favorites": 36281,
+      "visits": 6675097,
+      "playing": 28,
+      "favorites": 36291,
       "maxPlayers": 15
     },
     "test": {
@@ -898,8 +906,8 @@
       "maxPlayers": 50
     },
     "cssVotes": {
-      "up": 9919,
-      "down": 2877
+      "up": 9920,
+      "down": 2876
     },
     "mainGroup": {
       "name": "Tableboard Studios",
@@ -1377,6 +1385,13 @@
       "visits": 6673085,
       "playing": 66,
       "favorites": 36281,
+      "members": 47081
+    },
+    {
+      "at": "2026-12-24T10:14:15.882Z",
+      "visits": 6675097,
+      "playing": 28,
+      "favorites": 36291,
       "members": 47081
     }
   ]
