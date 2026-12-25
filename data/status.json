@@ -759,6 +759,15 @@
       "title": "Cruise Ship Simulator renamed",
       "text": "The place's name changed from “Cruise Ship Simulator” to “(REALISM UPDATE!) Cruise Ship Simulator”.",
       "source": "css"
+    },
+    {
+      "date": "2026-12-24",
+      "added": "2026-12-25T01:17:30.292Z",
+      "type": "game",
+      "auto": true,
+      "title": "Cruise Ship Simulator updated",
+      "text": "Roblox now shows Cruise Ship Simulator as last updated at 19:28 UTC on 24 Dec 2026 (previous check: 24 Dec 2026).",
+      "source": "css"
     }
   ],
   "stats": {
@@ -766,12 +775,12 @@
     "placeId": 17234598656,
     "testUniverseId": 9312735138,
     "buildUniverseId": 10764157170,
-    "readDate": "2026-12-24",
-    "visits": 6679518,
+    "readDate": "2026-12-25",
+    "visits": 6683037,
     "favorites": 36292,
-    "playing": 113,
-    "upVotes": 9922,
-    "downVotes": 2875,
+    "playing": 77,
+    "upVotes": 9924,
+    "downVotes": 2880,
     "maxPlayers": 15,
     "created": "2024-04-21",
     "updated": "2026-12-24",
