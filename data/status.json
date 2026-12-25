@@ -768,6 +768,15 @@
       "title": "Cruise Ship Simulator updated",
       "text": "Roblox now shows Cruise Ship Simulator as last updated at 19:28 UTC on 24 Dec 2026 (previous check: 24 Dec 2026).",
       "source": "css"
+    },
+    {
+      "date": "2026-12-25",
+      "added": "2026-12-25T10:23:58.679Z",
+      "type": "game",
+      "auto": true,
+      "title": "Cruise Ship Simulator updated",
+      "text": "Roblox now shows Cruise Ship Simulator as last updated at 03:33 UTC on 25 Dec 2026 (previous check: 24 Dec 2026).",
+      "source": "css"
     }
   ],
   "stats": {
@@ -776,15 +785,15 @@
     "testUniverseId": 9312735138,
     "buildUniverseId": 10764157170,
     "readDate": "2026-12-25",
-    "visits": 6683037,
-    "favorites": 36292,
-    "playing": 77,
+    "visits": 6685963,
+    "favorites": 36298,
+    "playing": 40,
     "upVotes": 9924,
     "downVotes": 2880,
     "maxPlayers": 15,
     "created": "2024-04-21",
-    "updated": "2026-12-24",
-    "groupMembers": 47092,
+    "updated": "2026-12-25",
+    "groupMembers": 47098,
     "testUpdated": "2026-12-24",
     "buildUpdated": "2026-12-08"
   },
