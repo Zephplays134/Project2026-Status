@@ -1,18 +1,18 @@
 {
   "schema": 1,
   "about": "Written by scripts/check.mjs (GitHub Actions, every 6 hours). Watched values, what changed, attention flags. The three headline answers are never changed automatically.",
-  "lastRun": "2026-12-25T10:23:58.679Z",
+  "lastRun": "2026-12-25T18:41:46.694Z",
   "lastRunOk": true,
-  "lastCommittedRun": "2026-12-25T10:23:58.679Z",
+  "lastCommittedRun": "2026-12-25T18:41:46.694Z",
   "schedule": "every 6 hours (cron 17 */6 * * *, UTC) + manual runs",
   "watched": {
     "testUpdated": "2026-12-24T17:09:08.431Z",
     "buildUpdated": "2026-12-08T16:30:38.624Z",
-    "cssUpdated": "2026-12-25T03:33:46.128Z",
-    "cssVisits": 6685963,
-    "cssPlaying": 40,
-    "cssFavorites": 36298,
-    "groupMembers": 47098,
+    "cssUpdated": "2026-12-25T16:34:10.763Z",
+    "cssVisits": 6689959,
+    "cssPlaying": 93,
+    "cssFavorites": 36308,
+    "groupMembers": 47101,
     "devGroupMembers": 34,
     "p26Listing": null,
     "devGroupWip": [
@@ -58,6 +58,14 @@
     }
   ],
   "changes": [
+    {
+      "at": "2026-12-25T18:41:46.694Z",
+      "kind": "place-updated",
+      "type": "game",
+      "title": "Cruise Ship Simulator updated",
+      "text": "Roblox now shows Cruise Ship Simulator as last updated at 16:34 UTC on 25 Dec 2026 (previous check: 25 Dec 2026).",
+      "source": "css"
+    },
     {
       "at": "2026-12-25T10:23:58.679Z",
       "kind": "place-updated",
@@ -517,6 +525,16 @@
   ],
   "runs": [
     {
+      "at": "2026-12-25T18:41:46.694Z",
+      "ok": true,
+      "partial": false,
+      "changes": 1,
+      "errors": [],
+      "via": "schedule",
+      "committed": true,
+      "reason": "1 change(s)"
+    },
+    {
       "at": "2026-12-25T10:23:58.679Z",
       "ok": true,
       "partial": false,
@@ -905,26 +923,16 @@
       "via": "schedule",
       "committed": true,
       "reason": "daily refresh"
-    },
-    {
-      "at": "2026-11-22T19:36:27.549Z",
-      "ok": true,
-      "partial": false,
-      "changes": 0,
-      "errors": [],
-      "via": "schedule",
-      "committed": true,
-      "reason": "daily refresh"
     }
   ],
   "values": {
     "css": {
       "name": "(REALISM UPDATE!) Cruise Ship Simulator",
-      "updated": "2026-12-25T03:33:46.128Z",
+      "updated": "2026-12-25T16:34:10.763Z",
       "created": "2024-04-21T05:03:47.783Z",
-      "visits": 6685963,
-      "playing": 40,
-      "favorites": 36298,
+      "visits": 6689959,
+      "playing": 93,
+      "favorites": 36308,
       "maxPlayers": 15
     },
     "test": {
@@ -946,12 +954,12 @@
       "maxPlayers": 50
     },
     "cssVotes": {
-      "up": 9924,
-      "down": 2880
+      "up": 9927,
+      "down": 2881
     },
     "mainGroup": {
       "name": "Tableboard Studios",
-      "members": 47098,
+      "members": 47101,
       "description": "--------------------------------------------------------------------\nHere at Tableboard Studios, we create enjoyable maritime games you may enjoy for countless hours and give you a memorable experience.\n--------------------------------------------------------------------\nCurrent Games: \n-Cruise Ship Simulator (2025)\nhttps://www.roblox.com/games/17234598656/Cruise-Ship-Simulator\n\n-Project 2027 (2027)\nTo be announced.\n--------------------------------------------------------------------\nDiscontinued Games: \n-Cruise Line Simulator: A New Era\nhttps://www.roblox.com/games/11955907947/Cruise-Line-Simulator-A-New-Era\n\n-Cruise Line Simulator: Classic\nhttps://www.roblox.com/games/6834929523/Cruise-Line-Simulator",
       "shout": null,
       "p26": null
@@ -1454,6 +1462,13 @@
       "playing": 40,
       "favorites": 36298,
       "members": 47098
+    },
+    {
+      "at": "2026-12-25T18:41:46.694Z",
+      "visits": 6689959,
+      "playing": 93,
+      "favorites": 36308,
+      "members": 47101
     }
   ]
 }
