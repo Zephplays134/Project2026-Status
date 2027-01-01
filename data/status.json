@@ -831,6 +831,24 @@
       "title": "Cruise Ship Simulator updated",
       "text": "Roblox now shows Cruise Ship Simulator as last updated at 04:58 UTC on 31 Dec 2026 (previous check: 28 Dec 2026).",
       "source": "css"
+    },
+    {
+      "date": "2026-12-31",
+      "added": "2027-01-01T06:45:40.494Z",
+      "type": "evidence",
+      "auto": true,
+      "title": "Project 2026 Testing Server updated",
+      "text": "Roblox now shows Project 2026 Testing Server as last updated at 23:57 UTC on 31 Dec 2026 (previous check: 27 Dec 2026).",
+      "source": "testserver"
+    },
+    {
+      "date": "2026-12-31",
+      "added": "2027-01-01T06:45:40.494Z",
+      "type": "game",
+      "auto": true,
+      "title": "Cruise Ship Simulator updated",
+      "text": "Roblox now shows Cruise Ship Simulator as last updated at 21:42 UTC on 31 Dec 2026 (previous check: 31 Dec 2026).",
+      "source": "css"
     }
   ],
   "stats": {
@@ -838,17 +856,17 @@
     "placeId": 17234598656,
     "testUniverseId": 9312735138,
     "buildUniverseId": 10764157170,
-    "readDate": "2026-12-31",
-    "visits": 6750200,
-    "favorites": 36466,
-    "playing": 45,
-    "upVotes": 9977,
-    "downVotes": 2897,
+    "readDate": "2027-01-01",
+    "visits": 6760809,
+    "favorites": 36504,
+    "playing": 53,
+    "upVotes": 9986,
+    "downVotes": 2901,
     "maxPlayers": 15,
     "created": "2024-04-21",
     "updated": "2026-12-31",
-    "groupMembers": 47194,
-    "testUpdated": "2026-12-27",
+    "groupMembers": 47218,
+    "testUpdated": "2026-12-31",
     "buildUpdated": "2026-12-08"
   },
   "sources": [
