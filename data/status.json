@@ -849,6 +849,24 @@
       "title": "Cruise Ship Simulator updated",
       "text": "Roblox now shows Cruise Ship Simulator as last updated at 21:42 UTC on 31 Dec 2026 (previous check: 31 Dec 2026).",
       "source": "css"
+    },
+    {
+      "date": "2027-01-01",
+      "added": "2027-01-01T23:32:53.268Z",
+      "type": "game",
+      "auto": true,
+      "title": "Cruise Ship Simulator updated",
+      "text": "Roblox now shows Cruise Ship Simulator as last updated at 20:45 UTC on 1 Jan 2027 (previous check: 31 Dec 2026).",
+      "source": "css"
+    },
+    {
+      "date": "2027-01-01",
+      "added": "2027-01-01T23:32:53.268Z",
+      "type": "evidence",
+      "auto": true,
+      "title": "Cruise Ship Simulator renamed",
+      "text": "The place's name changed from “(REALISM UPDATE!) Cruise Ship Simulator” to “Cruise Ship Simulator (⚓The Captain’s Update!)”.",
+      "source": "css"
     }
   ],
   "stats": {
@@ -857,15 +875,15 @@
     "testUniverseId": 9312735138,
     "buildUniverseId": 10764157170,
     "readDate": "2027-01-01",
-    "visits": 6760809,
-    "favorites": 36504,
-    "playing": 53,
-    "upVotes": 9986,
-    "downVotes": 2901,
+    "visits": 6769179,
+    "favorites": 36520,
+    "playing": 143,
+    "upVotes": 9993,
+    "downVotes": 2902,
     "maxPlayers": 15,
     "created": "2024-04-21",
-    "updated": "2026-12-31",
-    "groupMembers": 47218,
+    "updated": "2027-01-01",
+    "groupMembers": 47363,
     "testUpdated": "2026-12-31",
     "buildUpdated": "2026-12-08"
   },
